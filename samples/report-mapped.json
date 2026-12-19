@@ -1,0 +1,147 @@
+{
+  "tool": "sheetdelta",
+  "version": "0.1.0",
+  "generated_at": "2025-12-16T00:00:00Z",
+  "inputs": [
+    {
+      "role": "old",
+      "path": "old.pdf",
+      "sha256": "1c7c3164f19aa6bcb4b116bcfb963871164e4f3e716f6a4c04114ceea3cd2876"
+    },
+    {
+      "role": "new",
+      "path": "new.pdf",
+      "sha256": "9d5500c8343e00da1d6cb890b3aea43ab07df967b189fc416eeead67fac50f28"
+    },
+    {
+      "role": "map",
+      "path": "map.csv",
+      "sha256": "37c8d3246e80fab09e649f2921b2ed0fb00f1474744e3a2220c07aa9923dd757"
+    }
+  ],
+  "settings": {
+    "titleblock": [
+      0.62,
+      0.0,
+      1.0,
+      0.26
+    ],
+    "tolerance_pt": 0.5,
+    "id_pattern": "\\b[A-Z]{1,4}[-_.]?\\d{1,4}(?:\\.\\d{1,3})?[A-Z]?\\b"
+  },
+  "identical": false,
+  "counts": {
+    "incomplete": 0,
+    "drawing_changed": 1,
+    "titleblock_only": 2,
+    "added": 1,
+    "removed": 1,
+    "unchanged": 0
+  },
+  "warnings": [],
+  "sheets": [
+    {
+      "label": "A-101",
+      "status": "titleblock_only",
+      "paired_by": "sheet ID",
+      "old_page": 1,
+      "new_page": 2,
+      "old_id": "A-101",
+      "new_id": "A-101",
+      "drawing_changes": 0,
+      "titleblock_changes": 4,
+      "text_changes": [
+        {
+          "zone": "titleblock",
+          "old": "A",
+          "new": "B"
+        },
+        {
+          "zone": "titleblock",
+          "old": "2026-10-05",
+          "new": "2026-11-20"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "label": "A-102",
+      "status": "drawing_changed",
+      "paired_by": "sheet ID",
+      "old_page": 2,
+      "new_page": 4,
+      "old_id": "A-102",
+      "new_id": "A-102",
+      "drawing_changes": 28,
+      "titleblock_changes": 4,
+      "text_changes": [
+        {
+          "zone": "drawing",
+          "old": "LIVING 35.30 m2",
+          "new": "LIVING 38.20 m2"
+        },
+        {
+          "zone": "drawing",
+          "old": "BEDROOM 15.30 m2",
+          "new": "BEDROOM 12.40 m2"
+        },
+        {
+          "zone": "titleblock",
+          "old": "A",
+          "new": "B"
+        },
+        {
+          "zone": "titleblock",
+          "old": "2026-10-05",
+          "new": "2026-11-20"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "label": "A-201 -> A-210",
+      "status": "titleblock_only",
+      "paired_by": "map",
+      "old_page": 3,
+      "new_page": 1,
+      "old_id": "A-201",
+      "new_id": "A-210",
+      "drawing_changes": 0,
+      "titleblock_changes": 2,
+      "text_changes": [
+        {
+          "zone": "titleblock",
+          "old": "A-201",
+          "new": "A-210"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "label": "A-301",
+      "status": "removed",
+      "paired_by": "-",
+      "old_page": 4,
+      "new_page": null,
+      "old_id": "A-301",
+      "new_id": null,
+      "drawing_changes": 0,
+      "titleblock_changes": 0,
+      "text_changes": [],
+      "notes": []
+    },
+    {
+      "label": "A-401",
+      "status": "added",
+      "paired_by": "-",
+      "old_page": null,
+      "new_page": 3,
+      "old_id": null,
+      "new_id": "A-401",
+      "drawing_changes": 0,
+      "titleblock_changes": 0,
+      "text_changes": [],
+      "notes": []
+    }
+  ]
+}

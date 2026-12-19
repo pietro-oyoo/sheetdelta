@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheetdelta"
+version = "0.1.0"
+description = "Offline sheet-by-sheet comparison of two PDF drawing-set revisions, separating drawing changes from title-block-only changes."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Studio OYOO" }]
+requires-python = ">=3.11"
+dependencies = ["pypdf>=4.0"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Multimedia :: Graphics :: Presentation",
+]
+
+[project.scripts]
+sheetdelta = "sheetdelta.cli:main"
+
+[tool.setuptools]
+packages = ["sheetdelta"]

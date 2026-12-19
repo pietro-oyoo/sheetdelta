@@ -1,0 +1,11 @@
+SheetDelta 0.1.0
+Counts: Incomplete 0, Drawing changed 1, Title block only 1, Added 2, Removed 2, Unchanged 0
+
+  A-101  Title block only  old p1 / new p2  drawing 0, title block 4 element(s)
+  A-102  Drawing changed   old p2 / new p4  drawing 28, title block 4 element(s)
+  A-201  Removed           old p3 / new p-
+  A-210  Added             old p- / new p1
+  A-301  Removed           old p4 / new p-
+  A-401  Added             old p- / new p3
+HTML report: report-auto.html
+JSON report: report-auto.json
